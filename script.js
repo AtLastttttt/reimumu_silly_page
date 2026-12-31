@@ -19,7 +19,7 @@ for (let i = 0; i < ROWS; i++) {
     const mu = "mu".repeat(2 + Math.floor(Math.random() * 4));
     text.textContent = TEXT.replace("reimumu", "rei" + mu);
     text.style.animationDuration = `${rand(5, 20)}s`;
-    text.style.fontSize = `${rand(1.2, 5)}vw`;
+    text.style.fontSize = `calc(${rand(1.2, 5)} * var(--unit, 1vw))`;
     text.style.color = "#fff";
     text.style.opacity = rand(0.3, 0.55);
 
